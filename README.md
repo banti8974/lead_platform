@@ -324,6 +324,3 @@ Create member accounts via the Users page once logged in as admin.
 
 ---
 
-## AI Usage Note
-
-Claude (Anthropic) was used to accelerate scaffolding of boilerplate patterns (Mongoose schema structure, JWT middleware pattern, Tailwind class combinations). All business logic, the data model design, access control rules, test structure, and the Task B written deliverables were authored and reviewed by hand. The prompts were specific and directive — the output was reviewed, adjusted for this project's requirements, and integrated deliberately rather than pasted wholesale.
